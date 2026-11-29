@@ -492,6 +492,14 @@
    "base_low": 3426,
    "base_high": 3680,
    "ref_close": 3650.0
+  },
+  {
+   "day": "2026-11-29",
+   "ep": 1795939203,
+   "dir": "flat",
+   "base_low": 3426,
+   "base_high": 3680,
+   "ref_close": 3650.0
   }
  ],
  "results": [
