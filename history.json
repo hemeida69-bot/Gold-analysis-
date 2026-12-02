@@ -520,6 +520,14 @@
    "base_low": 3426,
    "base_high": 3701,
    "ref_close": 3673.47
+  },
+  {
+   "day": "2026-12-02",
+   "ep": 1796169606,
+   "dir": "down",
+   "base_low": 3426,
+   "base_high": 3701,
+   "ref_close": 3597.05
   }
  ],
  "results": [
