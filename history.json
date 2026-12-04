@@ -1,15 +1,6 @@
 {
  "preds": [
   {
-   "day": "2026-10-05",
-   "ep": 1791174424,
-   "dir": "down",
-   "base_low": 4134,
-   "base_high": 4161,
-   "ref_close": 4133.9,
-   "done": true
-  },
-  {
    "day": "2026-10-06",
    "ep": 1791244804,
    "dir": "down",
@@ -537,10 +528,25 @@
    "dir": "flat",
    "base_low": 3426,
    "base_high": 3701,
-   "ref_close": 3653.89
+   "ref_close": 3653.89,
+   "done": true
+  },
+  {
+   "day": "2026-12-04",
+   "ep": 1796364003,
+   "dir": "down",
+   "base_low": 3426,
+   "base_high": 3701,
+   "ref_close": 3649.92
   }
  ],
  "results": [
+  {
+   "d": "04/12 08:00",
+   "f": "محايد",
+   "a": "3,650",
+   "ok": true
+  },
   {
    "d": "03/12 07:00",
    "f": "هابط",
