@@ -1,15 +1,6 @@
 {
  "preds": [
   {
-   "day": "2026-10-24",
-   "ep": 1792800007,
-   "dir": "down",
-   "base_low": 3993,
-   "base_high": 4142,
-   "ref_close": 3996.9,
-   "done": true
-  },
-  {
    "day": "2026-10-25",
    "ep": 1792904896,
    "dir": "down",
@@ -538,6 +529,14 @@
    "base_low": 3612,
    "base_high": 3714,
    "ref_close": 3611.87
+  },
+  {
+   "day": "2026-12-23",
+   "ep": 1797984007,
+   "dir": "down",
+   "base_low": 3590,
+   "base_high": 3714,
+   "ref_close": 3607.32
   }
  ],
  "results": [
